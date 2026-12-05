@@ -1,0 +1,16 @@
+﻿Vosk Model Attribution
+======================
+
+Model: vosk-model-small-en-us-0.15
+Copyright: 2020 Alpha Cephei Inc.
+License: Apache License 2.0
+
+The Vosk model is distributed under the Apache License 2.0.
+A copy of the license is available at:
+
+https://www.apache.org/licenses/LICENSE-2.0
+
+Original model information:
+https://alphacephei.com/vosk/models
+
+This notice is provided for attribution and identification.

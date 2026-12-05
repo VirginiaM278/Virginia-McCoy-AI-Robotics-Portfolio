@@ -1,0 +1,9 @@
+﻿# Python dependencies for PiDog Final Show
+numpy
+opencv-python
+ai-edge-litert
+vosk
+
+# Raspberry Pi-specific dependencies:
+# picamera2 and pidog should be installed using
+# compatible Raspberry Pi OS / SunFounder instructions.
