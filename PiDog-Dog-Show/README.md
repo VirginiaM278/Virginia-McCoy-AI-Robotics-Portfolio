@@ -69,5 +69,20 @@ See `SETUP.md` for Raspberry Pi installation and hardware configuration notes.
 ## Development Status
 This repository contains selected project source files and supporting assets. Hardware-specific runtime testing must be performed on the target Raspberry Pi.
 
+## Individual Contributions – Virginia McCoy
+
+As a member of the PiDog Final Show team, I contributed to several areas of the project, including hardware setup, AI integration, computer vision, testing, and project documentation.
+
+My contributions included:
+
+- **Robot Assembly and Hardware Setup:** Participated in assembling the SunFounder PiDog, connecting hardware components, and preparing the robot for demonstrations.
+- **Voice Recognition and AI Q&A:** Worked with the voice recognition and AI assistant features to support interactive communication during the robot show.
+- **Camera and Object Recognition:** Contributed to the camera and object recognition demonstrations using the project's computer vision features.
+- **Testing and Troubleshooting:** Participated in testing robot movements, troubleshooting technical challenges, and improving the show demonstrations.
+- **PowerPoint and Project Documentation:** Helped organize and document the team's project, including preparing presentation materials to explain the robot's features and development.
+
+This project allowed me to gain hands-on experience with robotics hardware, artificial intelligence, computer vision, voice recognition, teamwork, and technical problem-solving.
+
+
 ## License
 Review the licenses and permissions of included software, models, and media before redistribution.
